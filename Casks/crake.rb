@@ -2,8 +2,8 @@
 # package's checksum) and pushed to dorhawk-software/homebrew-tap:
 #   brew install --cask dorhawk-software/tap/crake
 cask "crake" do
-  version "0.20.2"
-  sha256 "b593f368d2ce20d91680cc0ed74f2d5e31fceeb5f6c3640d01cc483d941e8bfb"
+  version "0.21.0"
+  sha256 "c660612d4af5e0c6fcde3d543bee6ab6c4ea9d8cb97ac18e7f7f9cc2607a5c18"
 
   url "https://github.com/dorhawk-software/crake/releases/download/v#{version}/Crake-#{version}.pkg"
   name "Crake"
